@@ -10,7 +10,7 @@ body:
     id: block
     attributes:
       label: 段落ID
-      description: "honbun/ の行頭にある ID（例: zkt-nosen-0001）"
+      description: "honbun/ の行頭にある ID（例: zkt-nosen-0002）"
     validations:
       required: true
   - type: textarea
